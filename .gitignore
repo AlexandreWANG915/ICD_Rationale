@@ -1,6 +1,13 @@
-data
-lightning_logs
-runs
+/data/
+!src/data/
+lightning_logs/
+runs/
+outputs/
+wandb/
+*.pdf
+*.pt
+*.bin
+*.safetensors
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -157,7 +164,7 @@ dmypy.json
 
 # Cython debug symbols
 cython_debug/
-data/
+/data/
 logs
 .idea
 # PyCharm
